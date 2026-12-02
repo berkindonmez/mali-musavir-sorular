@@ -1,5 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T17:30:05.003Z",
-  "packs": []
+  "generatedAt": "2026-12-02T17:56:27.425Z",
+  "packs": [
+    {
+      "id": "2026-W49",
+      "publishedAt": "2026-12-01T00:00:00+03:00",
+      "file": "packs/2026-w49.1363838dfe39.json",
+      "hash": "1363838dfe39",
+      "count": 3
+    }
+  ]
 }
